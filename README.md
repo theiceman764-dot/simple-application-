@@ -1,4 +1,4 @@
 # simple-application-
-A Spring Boot application for managing student registrations, featuring CRUD operations, RESTful APIs, and database integration for efficient student data management.
+This is a simple web application
 
 
